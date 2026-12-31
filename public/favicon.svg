@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" fill="#12100E" />
+  <rect x="4" y="4" width="56" height="56" stroke="#2C2621" stroke-width="1.5" />
+  <rect x="46" y="46" width="8" height="8" fill="#DE6A47" />
+  <text x="14" y="41" fill="#F2ECE1" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="500" letter-spacing="-1">PS</text>
+</svg>
